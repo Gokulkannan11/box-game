@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 Box Ball Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 4 Box Ball Game</h1>
+
+  <div class="input-section">
+    <input type="number" id="initial" placeholder="Enter initial value">
+    <button onclick="setInitial()">Set Initial</button>
+  </div>
+
+  <div class="boxes">
+    <div class="box violet" id="boxA">A (Violet): 0</div>
+    <div class="box orange" id="boxB">B (Orange): 0</div>
+    <div class="box green" id="boxC">C (Green): 0</div>
+    <div class="box white" id="boxD">D (White): 0</div>
+  </div>
+
+  <div class="choices">
+    <button onclick="applyChoice(1)">Choice 1</button>
+    <button onclick="applyChoice(2)">Choice 2</button>
+    <button onclick="applyChoice(3)">Choice 3</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
